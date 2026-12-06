@@ -1,0 +1,2 @@
+total_predictions,predictions_with_actual_values,mean_absolute_error,average_percentage_error,best_prediction_error,worst_prediction_error
+6,2,85.47254171018653,3.3457912802906824,1.8975394717140261,169.04754394865904

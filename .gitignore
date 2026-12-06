@@ -1,0 +1,23 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+#Environment variables and secrets
+.env
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Editor settings
+.vscode/
+
+# Exclude old prediction history backup
+reports/prediction_history_backup.csv
